@@ -1,0 +1,13 @@
+# News APIs
+- NewsAPI: https://newsapi.org/ (Free: 1000 requests/day)
+- Guardian API: https://open-platform.theguardian.com/ (Free: 12,000 requests/day)
+- New York Times API: https://developer.nytimes.com/ (Free: 1000 requests/day) -- ⭐️🔺should decide the dates
+
+# Social Media APIs
+- Twitter API v2: https://developer.twitter.com/ (Free tier available)
+- Reddit API: https://www.reddit.com/prefs/apps (Free)
+
+# Financial Data APIs
+- Alpha Vantage: https://www.alphavantage.co/ (Free: 5 requests/minute)
+- Yahoo Finance: No API key needed (using yfinance library)
+- FRED API: https://fred.stlouisfed.org/docs/api/ (Free) -- ⭐️🔺should decide the dates
